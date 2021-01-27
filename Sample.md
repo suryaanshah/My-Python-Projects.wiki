@@ -1,1 +1,0 @@
-This page will contain the *time-line* of the projects in this repository and also there internal READMEs. That is, the README of each mini-project as an addition to the *comments* present in the program file.
